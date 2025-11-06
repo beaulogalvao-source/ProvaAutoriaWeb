@@ -1,0 +1,34 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+  }
+  
+  .container {
+    width: 400px;
+    height: 300px;
+    background-color: #F3AC3C; /* fundo laranja */
+    position: relative;
+  }
+  
+  /* Quadrado azul grande */
+  .square.big {
+    width: 150px;
+    height: 150px;
+    background-color: #1A4341;
+    position: absolute;
+    right: 100px;
+    bottom: 75px;
+  }
+  
+  /* Quadrado marrom menor (em baixo à esquerda) */
+  .square.small {
+    width: 75px;
+    height: 75px;
+    background-color: #998235;
+    position: absolute;
+    left: 125px;
+    bottom: 75px;
+  }
